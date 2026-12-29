@@ -81,6 +81,7 @@
 | [MutahunterAI ](https://github.com/codeintegrity-ai/mutahunter) | 通过发现代码中的漏洞并为其生成测试，加速开发者的生产力和代码安全。开源并提供 CLI 或 CI/CD 管道支持。 |
 | [Meticulous.ai ](https://www.meticulous.ai/) | 自动生成、自动维护的端到端测试：随着应用程序的发展，测试套件也会不断更新。 |
 | [carbonate](https://carbonate.dev/) | 使用自然语言进行端到端测试。与现有的测试套件（目前支持 Jest、PHPUnit 和 Python 的 unittest）集成。 |
+| [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) | 按步骤比较两次 n8n 任务的模型观测记录，并用固定输入在本地复现差异。 |
 | [OctoMind ](https://www.octomind.dev/) | 自动维护并生成基于浏览器的端到端测试，集成到 Github Actions、Azure DevOps 等工具中。 |
 | [BlinqIO](https://blinq.io/) | BlinqIO AI Test Engineer 实现了应用程序的完整端到端测试自动化，帮助您更快发布高质量软件。借助 AI Test Engineer，您可以轻松将手动测试转换为测试自动化代码（Playwright，开源），并将其集成到您的 CI/CD 管道中。 |
 | [tusk](https://www.usetusk.ai/) | 通过高影响力的测试增加代码覆盖率。生成基于代码库上下文的单元测试和集成测试，捕捉开发者遗漏的边界情况。 |
